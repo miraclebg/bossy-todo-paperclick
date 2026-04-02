@@ -1,0 +1,22 @@
+{
+  "name": "bossy-todo-backend",
+  "version": "1.0.0",
+  "description": "Bossy TODO - Backend API",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "migrate": "node src/migrations/run.js"
+  },
+  "dependencies": {
+    "@fastify/cookie": "^11.0.2",
+    "@fastify/cors": "^11.0.0",
+    "@fastify/formbody": "^8.0.2",
+    "bcrypt": "^5.1.1",
+    "better-sqlite3": "^11.9.1",
+    "fastify": "^5.3.3",
+    "fastify-plugin": "^5.1.0",
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
